@@ -36,6 +36,10 @@ npm start
 
 This repo is not a full project — it’s a learning space where I explore TypeScript features and improve my coding skills.
 Feel free to check my code, give feedback, or suggest improvements.
-
+---
+## 👩‍💻 Author  
+Made with ❤️ by *Iram Shahzadi*  
+- [GitHub](https://github.com/Iram-Shahzadii)  
+- [LinkedIn](https://www.linkedin.com/in/iram-shahzadi-5294a6329/)
 
 ---
